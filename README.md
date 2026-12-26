@@ -1,4 +1,9 @@
-## Hi there 👋
+# Sylvester Adoyi Ojile
+Mathematics & Computer Science student at Altai State University (Class of 2027).
+
+Python · SQL · graph theory · data analysis
+
+📧 ojilesylvester7@gmail.com · Telegram: @dabwoy
 
 <!--
 **slyoj/slyoj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
